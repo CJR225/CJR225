@@ -16,3 +16,7 @@ racing world, and take on freelance full-stack projects.
 ## Tools
 
 C++ · TypeScript · React · Next.js · Node.js · Postgres · Docker
+
+## Links
+
+[Portfolio](https://cjrocco.me/) · [LinkedIn](https://www.linkedin.com/in/cjr225/)
