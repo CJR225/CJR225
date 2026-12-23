@@ -1,8 +1,14 @@
 ![Chris Rocco: software for engines, on and off the ground. A blue drift car's tire smoke rises into the launch plume of a rocket.](assets/header.png)
 
-I'm a software engineer in the aerospace sector. I work on engine control software: test automation, hardware/software integration, and requirements and verification to DO-178C.
+I've always loved building things, from computers to cars, and I get to do a lot of it through software.
 
-I also write embedded and desktop software for an automotive wiring company, and build websites for freelance clients. On track days I drift a '96 BMW 318ti.
+By day I'm a software engineer in the aerospace sector, working on the software that controls engines. I automate tests, bring hardware and software together on the bench, and verify the results to DO-178C, the safety standard for airborne software. It's careful work, and I like knowing why it has to be right.
+
+Outside of that, I help an automotive wiring company bring its older software up to date, including a CAN bus app that reads live engine data to help track down problems.
+
+I'm also a freelance web developer. I design and code custom React sites for clients and look after them once they're live, from hosting and security to speed, search visibility and accessibility. I enjoy taking a site from a first idea to something a business can rely on.
+
+When I'm not at a keyboard, I'm usually at the track, drifting my '96 BMW 318ti.
 
 ## What I build
 
