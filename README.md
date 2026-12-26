@@ -1,4 +1,4 @@
-![Chris Rocco: software for engines, on and off the ground. A blue BMW 318ti drifts on a wet track at night while a rocket launches behind it. cjrocco.me, linkedin.com/in/cjr225, github.com/CJR225](assets/banner.png)
+![Chris Rocco: software for engines, on and off the ground. Illustration of a blue BMW 318ti drifting on a wet track at night while a rocket launches behind it. cjrocco.me, linkedin.com/in/cjr225, github.com/CJR225](assets/banner-illustrated.png)
 
 I've always loved building things, from computers to cars, and I get to do a lot of it through software.
 
